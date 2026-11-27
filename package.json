@@ -1,0 +1,21 @@
+{
+  "name": "evoting-kampus-api",
+  "version": "1.0.0",
+  "description": "Final Project Backend: REST API E-Voting Pemilihan Ketua Organisasi Kampus",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "author": "Nama Kamu",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}

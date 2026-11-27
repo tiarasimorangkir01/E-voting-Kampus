@@ -32,7 +32,7 @@ evoting-api/
 1. Pastikan Node.js dan MongoDB sudah terpasang dan MongoDB sedang berjalan.
 2. Clone repository lalu masuk ke foldernya:
    ```
-   git clone <url-repository>
+   git clone <https://github.com/tiarasimorangkir01/E-voting-Kampus>
    cd evoting-api
    ```
 3. Install dependencies:
